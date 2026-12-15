@@ -1,0 +1,21 @@
+MARINE ENGINE FEATURE ENGINEERING REPORT
+=======================================================
+Original rows: 10000
+Original columns: 20
+Final rows: 10000
+Input feature count: 49
+Target column: Fault_Label
+
+Generated feature groups:
+- Time-related features
+- Vibration features
+- Cylinder pressure features
+- Exhaust temperature features
+
+Missing feature values: 0
+Infinite feature values: 0
+Target classes: [0, 1, 2, 3, 4, 5, 6, 7]
+
+Target excluded from all feature calculations: Yes
+Original sensor measurements preserved: Yes
+Output file: data\processed\feature_engineered_dataset.csv
