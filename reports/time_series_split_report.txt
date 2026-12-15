@@ -1,0 +1,60 @@
+MARINE ENGINE CHRONOLOGICAL SPLIT REPORT
+============================================================
+Total observations: 10000
+Total columns: 51
+
+SPLIT CONFIGURATION
+Training: 70%
+Validation: 15%
+Testing: 15%
+
+SPLIT DETAILS
+
+Training:
+Observations: 7000
+Percentage: 70.00%
+Start: 2024-01-01 00:00:00
+End: 2024-01-01 01:56:39
+Fault classes present: [0, 1, 2, 3, 4, 5, 6, 7]
+
+Validation:
+Observations: 1500
+Percentage: 15.00%
+Start: 2024-01-01 01:56:40
+End: 2024-01-01 02:21:39
+Fault classes present: [0, 1, 2, 3, 4, 5, 6, 7]
+
+Testing:
+Observations: 1500
+Percentage: 15.00%
+Start: 2024-01-01 02:21:40
+End: 2024-01-01 02:46:39
+Fault classes present: [0, 1, 2, 3, 4, 5, 6, 7]
+
+CLASS DISTRIBUTION
+             Training  Validation  Testing
+Fault_Label                               
+0                4589         971      947
+1                 350          80       79
+2                 345          72       81
+3                 338          74       76
+4                 345          65       71
+5                 320          88       91
+6                 367          76       76
+7                 346          74       79
+
+VALIDATION RESULTS
+Chronological ordering: Passed
+Duplicate timestamp check: Passed
+Chronological boundary check: Passed
+Random shuffling: Not used
+
+DATA LEAKAGE PREVENTION
+Splitting performed before feature scaling.
+No future observations included in earlier splits.
+
+OUTPUT FILES
+train_dataset.csv
+validation_dataset.csv
+test_dataset.csv
+split_class_distribution.csv
