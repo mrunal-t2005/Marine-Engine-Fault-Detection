@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+data/raw/*
+data/processed/*
+
+# Model files
+models/*
+*.pkl
+*.pth
+*.pt
+*.h5
+
+# Reports generated during experiments
+reports/figures/*
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
