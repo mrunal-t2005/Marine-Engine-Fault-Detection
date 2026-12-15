@@ -1,0 +1,88 @@
+MARINE ENGINE FAULT DETECTION
+CLASS IMBALANCE ANALYSIS REPORT
+=================================================================
+
+1. CLASS DISTRIBUTION
+---------------------------------------------
+   Dataset  Fault_Class  Count  Percentage
+  Training            0   4589     65.5571
+  Training            1    350      5.0000
+  Training            2    345      4.9286
+  Training            3    338      4.8286
+  Training            4    345      4.9286
+  Training            5    320      4.5714
+  Training            6    367      5.2429
+  Training            7    346      4.9429
+Validation            0    971     64.7333
+Validation            1     80      5.3333
+Validation            2     72      4.8000
+Validation            3     74      4.9333
+Validation            4     65      4.3333
+Validation            5     88      5.8667
+Validation            6     76      5.0667
+Validation            7     74      4.9333
+      Test            0    947     63.1333
+      Test            1     79      5.2667
+      Test            2     81      5.4000
+      Test            3     76      5.0667
+      Test            4     71      4.7333
+      Test            5     91      6.0667
+      Test            6     76      5.0667
+      Test            7     79      5.2667
+
+2. IMBALANCE METRICS
+---------------------------------------------
+   Dataset  Number_of_Classes  Majority_Class_Count  Minority_Class_Count  Imbalance_Ratio  Class_Count_CV
+  Training                  8                  4589                   320          14.3406          1.6044
+Validation                  8                   971                    65          14.9385          1.5797
+      Test                  8                   947                    71          13.3380          1.5313
+
+3. INVERSE-FREQUENCY CLASS WEIGHTS
+---------------------------------------------
+   Dataset  Fault_Class  Sample_Count  Suggested_Class_Weight
+  Training            0          4589                0.190673
+  Training            1           350                2.500000
+  Training            2           345                2.536232
+  Training            3           338                2.588757
+  Training            4           345                2.536232
+  Training            5           320                2.734375
+  Training            6           367                2.384196
+  Training            7           346                2.528902
+Validation            0           971                0.193100
+Validation            1            80                2.343750
+Validation            2            72                2.604167
+Validation            3            74                2.533784
+Validation            4            65                2.884615
+Validation            5            88                2.130682
+Validation            6            76                2.467105
+Validation            7            74                2.533784
+      Test            0           947                0.197994
+      Test            1            79                2.373418
+      Test            2            81                2.314815
+      Test            3            76                2.467105
+      Test            4            71                2.640845
+      Test            5            91                2.060440
+      Test            6            76                2.467105
+      Test            7            79                2.373418
+
+4. METHODOLOGICAL OBSERVATIONS
+---------------------------------------------
+Class weights are calculated independently for each split.
+Training class weights are the only weights to consider
+for model fitting.
+Validation and test weights are reported for analysis only.
+
+No SMOTE, oversampling, undersampling or other resampling
+has been applied.
+
+The chronological train/validation/test split is preserved.
+
+Class weights are preliminary candidates and must be
+evaluated using validation performance.
+
+5. RECOMMENDATION
+---------------------------------------------
+Compare an unweighted baseline against a training-weighted
+model in the modeling stage.
+Use macro F1-score and per-class recall alongside accuracy.
+Do not use test performance to select class weights.
