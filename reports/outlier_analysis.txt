@@ -1,0 +1,176 @@
+MARINE ENGINE FAULT DETECTION
+OUTLIER INVESTIGATION REPORT
+
+============================================================
+
+OVERALL SENSOR OUTLIER ANALYSIS
+
+                Sensor       Q1       Q3     IQR  Lower_Bound  Upper_Bound  Outlier_Count  Outlier_Percentage
+             Shaft_RPM 915.8529 984.2169 68.3640     813.3070    1086.7629             47                0.47
+           Engine_Load  63.3073  76.6241 13.3168      43.3321      96.5993             80                0.80
+             Fuel_Flow 118.9491 139.8473 20.8982      87.6017     171.1947             92                0.92
+          Air_Pressure   1.1168   1.2617  0.1449       0.8995       1.4790            533                5.33
+          Ambient_Temp  25.9308  30.0581  4.1274      19.7397      36.2492             65                0.65
+              Oil_Temp  76.7918  83.9649  7.1730      66.0323      94.7244            289                2.89
+          Oil_Pressure   3.1195   3.7333  0.6138       2.1988       4.6541            670                6.70
+           Vibration_X   0.0374   0.0655  0.0281      -0.0047       0.1077            532                5.32
+           Vibration_Y   0.0369   0.0658  0.0289      -0.0065       0.1091            531                5.31
+           Vibration_Z   0.0473   0.0759  0.0286       0.0044       0.1189            538                5.38
+    Cylinder1_Pressure 137.8989 151.5826 13.6837     117.3733     172.1081            113                1.13
+Cylinder1_Exhaust_Temp 400.3794 441.8749 41.4955     338.1362     504.1181            232                2.32
+    Cylinder2_Pressure 137.9410 151.7391 13.7982     117.2437     172.4364            120                1.20
+Cylinder2_Exhaust_Temp 400.6544 442.2062 41.5518     338.3267     504.5339            224                2.24
+    Cylinder3_Pressure 138.0233 151.7029 13.6796     117.5038     172.2223            131                1.31
+Cylinder3_Exhaust_Temp 400.6288 442.5530 41.9242     337.7425     505.4394            220                2.20
+    Cylinder4_Pressure 138.0196 151.6275 13.6079     117.6077     172.0394            126                1.26
+Cylinder4_Exhaust_Temp 399.7696 440.9220 41.1524     338.0410     502.6506            231                2.31
+
+CLASS-WISE OUTLIER ANALYSIS
+
+ Fault_Label                 Sensor  Observations  Outlier_Count  Outlier_Percentage
+           0              Shaft_RPM          6507             22              0.3381
+           0            Engine_Load          6507             46              0.7069
+           0              Fuel_Flow          6507             58              0.8913
+           0           Air_Pressure          6507             40              0.6147
+           0           Ambient_Temp          6507             48              0.7377
+           0               Oil_Temp          6507             39              0.5994
+           0           Oil_Pressure          6507             51              0.7838
+           0            Vibration_X          6507             54              0.8299
+           0            Vibration_Y          6507             50              0.7684
+           0            Vibration_Z          6507             40              0.6147
+           0     Cylinder1_Pressure          6507             50              0.7684
+           0 Cylinder1_Exhaust_Temp          6507             49              0.7530
+           0     Cylinder2_Pressure          6507             42              0.6455
+           0 Cylinder2_Exhaust_Temp          6507             40              0.6147
+           0     Cylinder3_Pressure          6507             47              0.7223
+           0 Cylinder3_Exhaust_Temp          6507             45              0.6916
+           0     Cylinder4_Pressure          6507             39              0.5994
+           0 Cylinder4_Exhaust_Temp          6507             55              0.8452
+           1              Shaft_RPM           509              3              0.5894
+           1            Engine_Load           509              9              1.7682
+           1              Fuel_Flow           509              5              0.9823
+           1           Air_Pressure           509              2              0.3929
+           1           Ambient_Temp           509              1              0.1965
+           1               Oil_Temp           509              6              1.1788
+           1           Oil_Pressure           509              3              0.5894
+           1            Vibration_X           509              1              0.1965
+           1            Vibration_Y           509              7              1.3752
+           1            Vibration_Z           509              1              0.1965
+           1     Cylinder1_Pressure           509              2              0.3929
+           1 Cylinder1_Exhaust_Temp           509              4              0.7859
+           1     Cylinder2_Pressure           509              2              0.3929
+           1 Cylinder2_Exhaust_Temp           509              1              0.1965
+           1     Cylinder3_Pressure           509              7              1.3752
+           1 Cylinder3_Exhaust_Temp           509              4              0.7859
+           1     Cylinder4_Pressure           509              3              0.5894
+           1 Cylinder4_Exhaust_Temp           509              4              0.7859
+           2              Shaft_RPM           498              1              0.2008
+           2            Engine_Load           498              6              1.2048
+           2              Fuel_Flow           498              2              0.4016
+           2           Air_Pressure           498              6              1.2048
+           2           Ambient_Temp           498              5              1.0040
+           2               Oil_Temp           498              4              0.8032
+           2           Oil_Pressure           498              2              0.4016
+           2            Vibration_X           498              3              0.6024
+           2            Vibration_Y           498              7              1.4056
+           2            Vibration_Z           498              6              1.2048
+           2     Cylinder1_Pressure           498             11              2.2088
+           2 Cylinder1_Exhaust_Temp           498              4              0.8032
+           2     Cylinder2_Pressure           498              2              0.4016
+           2 Cylinder2_Exhaust_Temp           498              9              1.8072
+           2     Cylinder3_Pressure           498             15              3.0120
+           2 Cylinder3_Exhaust_Temp           498              4              0.8032
+           2     Cylinder4_Pressure           498              7              1.4056
+           2 Cylinder4_Exhaust_Temp           498              8              1.6064
+           3              Shaft_RPM           488              5              1.0246
+           3            Engine_Load           488              5              1.0246
+           3              Fuel_Flow           488              0              0.0000
+           3           Air_Pressure           488              1              0.2049
+           3           Ambient_Temp           488              3              0.6148
+           3               Oil_Temp           488              3              0.6148
+           3           Oil_Pressure           488              4              0.8197
+           3            Vibration_X           488              7              1.4344
+           3            Vibration_Y           488              3              0.6148
+           3            Vibration_Z           488              7              1.4344
+           3     Cylinder1_Pressure           488              5              1.0246
+           3 Cylinder1_Exhaust_Temp           488              2              0.4098
+           3     Cylinder2_Pressure           488              4              0.8197
+           3 Cylinder2_Exhaust_Temp           488              4              0.8197
+           3     Cylinder3_Pressure           488              5              1.0246
+           3 Cylinder3_Exhaust_Temp           488             11              2.2541
+           3     Cylinder4_Pressure           488              6              1.2295
+           3 Cylinder4_Exhaust_Temp           488              8              1.6393
+           4              Shaft_RPM           481              5              1.0395
+           4            Engine_Load           481              6              1.2474
+           4              Fuel_Flow           481              6              1.2474
+           4           Air_Pressure           481              6              1.2474
+           4           Ambient_Temp           481              2              0.4158
+           4               Oil_Temp           481              9              1.8711
+           4           Oil_Pressure           481              1              0.2079
+           4            Vibration_X           481              0              0.0000
+           4            Vibration_Y           481              0              0.0000
+           4            Vibration_Z           481              6              1.2474
+           4     Cylinder1_Pressure           481              1              0.2079
+           4 Cylinder1_Exhaust_Temp           481              2              0.4158
+           4     Cylinder2_Pressure           481              1              0.2079
+           4 Cylinder2_Exhaust_Temp           481             11              2.2869
+           4     Cylinder3_Pressure           481              1              0.2079
+           4 Cylinder3_Exhaust_Temp           481              3              0.6237
+           4     Cylinder4_Pressure           481              2              0.4158
+           4 Cylinder4_Exhaust_Temp           481              3              0.6237
+           5              Shaft_RPM           499              0              0.0000
+           5            Engine_Load           499              3              0.6012
+           5              Fuel_Flow           499              3              0.6012
+           5           Air_Pressure           499              6              1.2024
+           5           Ambient_Temp           499              0              0.0000
+           5               Oil_Temp           499              3              0.6012
+           5           Oil_Pressure           499              1              0.2004
+           5            Vibration_X           499              4              0.8016
+           5            Vibration_Y           499              3              0.6012
+           5            Vibration_Z           499              4              0.8016
+           5     Cylinder1_Pressure           499              1              0.2004
+           5 Cylinder1_Exhaust_Temp           499              2              0.4008
+           5     Cylinder2_Pressure           499              9              1.8036
+           5 Cylinder2_Exhaust_Temp           499              8              1.6032
+           5     Cylinder3_Pressure           499              1              0.2004
+           5 Cylinder3_Exhaust_Temp           499              0              0.0000
+           5     Cylinder4_Pressure           499              6              1.2024
+           5 Cylinder4_Exhaust_Temp           499              5              1.0020
+           6              Shaft_RPM           519              7              1.3487
+           6            Engine_Load           519              1              0.1927
+           6              Fuel_Flow           519              3              0.5780
+           6           Air_Pressure           519              1              0.1927
+           6           Ambient_Temp           519              3              0.5780
+           6               Oil_Temp           519              1              0.1927
+           6           Oil_Pressure           519              3              0.5780
+           6            Vibration_X           519              3              0.5780
+           6            Vibration_Y           519              3              0.5780
+           6            Vibration_Z           519              6              1.1561
+           6     Cylinder1_Pressure           519              4              0.7707
+           6 Cylinder1_Exhaust_Temp           519              5              0.9634
+           6     Cylinder2_Pressure           519              1              0.1927
+           6 Cylinder2_Exhaust_Temp           519              3              0.5780
+           6     Cylinder3_Pressure           519              5              0.9634
+           6 Cylinder3_Exhaust_Temp           519              6              1.1561
+           6     Cylinder4_Pressure           519              3              0.5780
+           6 Cylinder4_Exhaust_Temp           519              6              1.1561
+           7              Shaft_RPM           499              4              0.8016
+           7            Engine_Load           499              5              1.0020
+           7              Fuel_Flow           499              3              0.6012
+           7           Air_Pressure           499             10              2.0040
+           7           Ambient_Temp           499              4              0.8016
+           7               Oil_Temp           499              1              0.2004
+           7           Oil_Pressure           499              4              0.8016
+           7            Vibration_X           499              2              0.4008
+           7            Vibration_Y           499              8              1.6032
+           7            Vibration_Z           499              0              0.0000
+           7     Cylinder1_Pressure           499              4              0.8016
+           7 Cylinder1_Exhaust_Temp           499              6              1.2024
+           7     Cylinder2_Pressure           499              2              0.4008
+           7 Cylinder2_Exhaust_Temp           499              0              0.0000
+           7     Cylinder3_Pressure           499              6              1.2024
+           7 Cylinder3_Exhaust_Temp           499              0              0.0000
+           7     Cylinder4_Pressure           499              4              0.8016
+           7 Cylinder4_Exhaust_Temp           499             13              2.6052
+
+Note: Outliers have been identified, not removed.
