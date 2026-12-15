@@ -1,0 +1,77 @@
+MARINE ENGINE FAULT DETECTION
+DATASET INSPECTION REPORT
+
+==================================================
+
+Observations: 10000
+Columns: 20
+
+COLUMN DATA TYPES
+Timestamp                     str
+Shaft_RPM                 float64
+Engine_Load               float64
+Fuel_Flow                 float64
+Air_Pressure              float64
+Ambient_Temp              float64
+Oil_Temp                  float64
+Oil_Pressure              float64
+Vibration_X               float64
+Vibration_Y               float64
+Vibration_Z               float64
+Fault_Label                 int64
+Cylinder1_Pressure        float64
+Cylinder1_Exhaust_Temp    float64
+Cylinder2_Pressure        float64
+Cylinder2_Exhaust_Temp    float64
+Cylinder3_Pressure        float64
+Cylinder3_Exhaust_Temp    float64
+Cylinder4_Pressure        float64
+Cylinder4_Exhaust_Temp    float64
+
+MISSING VALUES
+Timestamp                 0
+Shaft_RPM                 0
+Engine_Load               0
+Fuel_Flow                 0
+Air_Pressure              0
+Ambient_Temp              0
+Oil_Temp                  0
+Oil_Pressure              0
+Vibration_X               0
+Vibration_Y               0
+Vibration_Z               0
+Fault_Label               0
+Cylinder1_Pressure        0
+Cylinder1_Exhaust_Temp    0
+Cylinder2_Pressure        0
+Cylinder2_Exhaust_Temp    0
+Cylinder3_Pressure        0
+Cylinder3_Exhaust_Temp    0
+Cylinder4_Pressure        0
+Cylinder4_Exhaust_Temp    0
+
+DUPLICATE RECORDS
+0
+
+FAULT DISTRIBUTION
+             Observations  Percentage
+Fault_Label                          
+0                    6507       65.07
+1                     509        5.09
+2                     498        4.98
+3                     488        4.88
+4                     481        4.81
+5                     499        4.99
+6                     519        5.19
+7                     499        4.99
+
+STATISTICAL SUMMARY
+       Shaft_RPM  Engine_Load  Fuel_Flow  Air_Pressure  Ambient_Temp   Oil_Temp  Oil_Pressure  Vibration_X  Vibration_Y  Vibration_Z  Fault_Label  Cylinder1_Pressure  Cylinder1_Exhaust_Temp  Cylinder2_Pressure  Cylinder2_Exhaust_Temp  Cylinder3_Pressure  Cylinder3_Exhaust_Temp  Cylinder4_Pressure  Cylinder4_Exhaust_Temp
+count  10000.000    10000.000  10000.000     10000.000     10000.000  10000.000     10000.000    10000.000    10000.000    10000.000     10000.00           10000.000               10000.000           10000.000               10000.000           10000.000               10000.000           10000.000               10000.000
+mean     949.921       69.892    129.157         1.172        28.012     80.729         3.352        0.064        0.064        0.080         1.40             144.716                 422.138             144.660                 422.979             144.702                 422.701             144.654                 421.617
+std       49.660        9.986     15.740         0.151         3.030      6.019         0.612        0.068        0.067        0.091         2.25              10.330                  33.487              10.479                  33.907              10.427                  34.053              10.446                  33.509
+min      752.332       26.540     63.672         0.303        16.784     60.624         0.444       -0.024       -0.033       -0.019         0.00              89.665                 299.933              94.467                 316.731              88.421                 309.777              86.986                 313.481
+25%      915.853       63.307    118.949         1.117        25.931     76.792         3.120        0.037        0.037        0.047         0.00             137.899                 400.379             137.941                 400.654             138.023                 400.629             138.020                 399.770
+50%      950.159       69.874    129.392         1.192        28.042     80.261         3.451        0.051        0.052        0.061         0.00             144.911                 420.411             144.845                 420.928             144.927                 421.118             144.805                 420.410
+75%      984.217       76.624    139.847         1.262        30.058     83.965         3.733        0.066        0.066        0.076         2.00             151.583                 441.875             151.739                 442.206             151.703                 442.553             151.628                 440.922
+max     1146.409      105.459    183.335         1.592        39.018    112.625         5.057        0.488        0.484        0.589         7.00             184.219                 612.585             182.874                 592.001             181.400                 604.793             185.698                 611.916
