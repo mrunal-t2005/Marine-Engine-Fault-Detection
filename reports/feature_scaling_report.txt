@@ -1,0 +1,98 @@
+MARINE ENGINE FAULT DETECTION
+FEATURE SCALING REPORT
+============================================================
+
+Scaling method: StandardScaler (Z-score normalization)
+Formula: z = (x - training_mean) / training_std
+
+DATASET SIZES
+----------------------------------------
+Training rows: 7000
+Validation rows: 1500
+Test rows: 1500
+
+Number of scaled features: 49
+Excluded columns: Timestamp, Fault_Label
+
+SCALING PROCEDURE
+----------------------------------------
+1. Scaler fitted exclusively on training features.
+2. Training data transformed using fitted scaler.
+3. Validation data transformed using same scaler.
+4. Test data transformed using same scaler.
+5. Original split datasets were not modified.
+
+TRAINING DATA VERIFICATION
+----------------------------------------
+Maximum absolute feature mean: 0.000000000000
+Maximum absolute std deviation from 1 (non-constant): 0.000000000000
+
+CONSTANT FEATURES
+----------------------------------------
+None
+
+VALIDATION CHECKS
+----------------------------------------
+All scaled feature values are finite.
+All timestamps preserved.
+All target labels preserved.
+All dataset row counts preserved.
+Training means approximately zero.
+Training standard deviations approximately one for non-constant features.
+
+METHODOLOGICAL NOTE
+----------------------------------------
+Validation and test data were not used to fit the scaler.
+Their means and standard deviations are not expected to be zero and one.
+The saved scaler must be reused for future unseen observations.
+
+Scaled features:
+Shaft_RPM
+Engine_Load
+Fuel_Flow
+Air_Pressure
+Ambient_Temp
+Oil_Temp
+Oil_Pressure
+Vibration_X
+Vibration_Y
+Vibration_Z
+Cylinder1_Pressure
+Cylinder1_Exhaust_Temp
+Cylinder2_Pressure
+Cylinder2_Exhaust_Temp
+Cylinder3_Pressure
+Cylinder3_Exhaust_Temp
+Cylinder4_Pressure
+Cylinder4_Exhaust_Temp
+Elapsed_Seconds
+Time_Difference_Seconds
+Vibration_Resultant
+Vibration_RMS
+Vibration_Axis_Mean
+Vibration_Axis_Std
+Vibration_Max_Absolute
+Mean_Cylinder_Pressure
+Std_Cylinder_Pressure
+Pressure_Range
+Pressure_CV
+Cylinder1_Pressure_Deviation
+Cylinder1_Pressure_Relative_Deviation
+Cylinder2_Pressure_Deviation
+Cylinder2_Pressure_Relative_Deviation
+Cylinder3_Pressure_Deviation
+Cylinder3_Pressure_Relative_Deviation
+Cylinder4_Pressure_Deviation
+Cylinder4_Pressure_Relative_Deviation
+Mean_Exhaust_Temp
+Std_Exhaust_Temp
+Exhaust_Temp_Range
+Exhaust_Temp_CV
+Cylinder1_Temp_Deviation
+Cylinder1_Temp_Relative_Deviation
+Cylinder2_Temp_Deviation
+Cylinder2_Temp_Relative_Deviation
+Cylinder3_Temp_Deviation
+Cylinder3_Temp_Relative_Deviation
+Cylinder4_Temp_Deviation
+Cylinder4_Temp_Relative_Deviation
